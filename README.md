@@ -6,6 +6,9 @@ This repository contains a simple, single-page Login UI developed for a software
 
 The application successfully handles the following test scenarios:
 
+**Student Name:**  Yağız Efe Yılmazer
+* **Student ID:**  22314904
+
 ## 🔑 System Credentials
 To test a valid login scenario, please use the following credentials:
 * **Username:** `admin`
